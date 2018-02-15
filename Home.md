@@ -1,2 +1,8 @@
-<h1 style="color:blue">Hola Hola</h1>
+<style>
+.hh{
+color:blue;
+}
+</style>
+
+<h1 class="hh">Hola Hola</h1>
 
