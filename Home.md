@@ -1,2 +1,2 @@
-<h1>Hola Hola</h1>
+<h1 style="color:blue">Hola Hola</h1>
 
