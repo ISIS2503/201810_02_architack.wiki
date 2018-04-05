@@ -1,3 +1,4 @@
+
 Actividad | Descripción | Responsable |
 --------------------------------------
 Revisar funcionamiento modulo wi-f |Revisar si el modulo wi-fi postea como debería | Jorge Andres Gomez|
